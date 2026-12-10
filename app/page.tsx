@@ -129,8 +129,10 @@ export default function Home() {
             <h2>Will you be<br/><em>my girlfriend?</em></h2>
             <p className="rsvp-copy">I'd like to choose you, in all the little ways and all the big ones. Even from here.</p>
             {!accepted ? (
-              <div className="rsvp-actions"><button className="button button-dark" onClick={() => { setAccepted(true); setShowNote(true); }}>YES. I'M YOUR GIRLFRIEND. <span>♡</span></button><button className="button button-quiet" onClick={() => setShowNote(true)}>LET'S TALK ABOUT IT</button></div>
-              <button className="tiny-tease" onClick={() => setNoCount((n) => n + 1)}>{noCount === 0 ? 'I have a question…' : noCount === 1 ? 'Wait, are you sure you meant to click that?' : noCount === 2 ? 'Paruuu, I prepared a whole website 😭' : noCount === 3 ? 'Okay, okay. I’ll stop being dramatic.' : 'I promise I can behave. (Mostly.)'}</button>
+              <>
+                <div className="rsvp-actions"><button className="button button-dark" onClick={() => { setAccepted(true); setShowNote(true); }}>YES. I'M YOUR GIRLFRIEND. <span>♡</span></button><button className="button button-quiet" onClick={() => setShowNote(true)}>LET'S TALK ABOUT IT</button></div>
+                <button className="tiny-tease" onClick={() => setNoCount((n) => n + 1)}>{noCount === 0 ? 'I have a question…' : noCount === 1 ? 'Wait, are you sure you meant to click that?' : noCount === 2 ? 'Paruuu, I prepared a whole website 😭' : noCount === 3 ? 'Okay, okay. I’ll stop being dramatic.' : 'I promise I can behave. (Mostly.)'}</button>
+              </>
             ) : (
               <div className="accepted"><span className="accepted-mark">♡</span><p className="accepted-kicker">THE WAIT, THE SILENCE, THE LITTLE HOPES...</p><h3>It finally happened.</h3><p>And just like that, we're not wondering what this could be anymore. We're choosing to find out.</p><p className="dress-line">“I don't want you like a best friend.”</p><p>I can't wait to see what we make of this. And hopefully, to turn these miles into a real hug soon.</p><button className="button button-dark" onClick={() => setShowNote(true)}>A LITTLE NOTE FOR YOU <span>↗</span></button></div>
             )}
