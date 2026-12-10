@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'The Art of Romance — Across the Distance',
-  description: 'A little love letter across the distance. A question, a soundtrack, and hopefully a January hello.',
+  description: 'A little love letter across the distance. A question asked with intention, and a soundtrack for what comes next.',
   viewport: 'width=device-width, initial-scale=1, viewport-fit=cover',
 };
 
