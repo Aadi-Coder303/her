@@ -3,15 +3,16 @@
 import { useEffect, useState } from 'react';
 
 const songs = [
-  { title: 'Dress', artist: 'Taylor Swift', note: 'For everything we kept almost saying.', url: 'https://music.apple.com/vc/song/1440934421', embed: 'https://embed.music.apple.com/us/song/1440934421', number: '01' },
-  { title: 'Make You Mine', artist: 'PUBLIC', note: 'For the part where we finally say it.', url: 'https://music.apple.com/us/song/1474871034', embed: 'https://embed.music.apple.com/us/song/1474871034', number: '02' },
+  { id: 'dress', title: 'Dress', artist: 'Taylor Swift', note: 'For everything we kept almost saying.', url: 'https://music.apple.com/vc/song/1440934421', embed: 'https://embed.music.apple.com/us/song/1440934421', number: '01' },
+  { id: 'make-you-mine', title: 'Make You Mine', artist: 'PUBLIC', note: 'For the part where we finally say it.', url: 'https://music.apple.com/us/song/1474871034', embed: 'https://embed.music.apple.com/us/song/1474871034', number: '02' },
 ];
 
 export default function Home() {
   const [opened, setOpened] = useState(false);
   const [accepted, setAccepted] = useState(false);
   const [showNote, setShowNote] = useState(false);
-  const [copied, setCopied] = useState(false);\n  const [noCount, setNoCount] = useState(0);
+  const [copied, setCopied] = useState(false);
+  const [noCount, setNoCount] = useState(0);
 
   useEffect(() => {
     document.body.classList.toggle('invitation-open', opened);
@@ -98,11 +99,11 @@ export default function Home() {
             <div className="section-label">02 / THE EVENING</div>
             <div className="details-heading"><p className="script-line">A little hope for sometime soon</p><h2>Maybe the next time<br/><em>is in person.</em></h2></div>
             <div className="details-grid">
-              <article className="detail-card detail-card-when"><span className="detail-no">I.</span><span className="detail-title">THE WHEN</span><p>Whenever it feels right.</p><small>A QUIET POSSIBILITY FOR EARLY 2027</small></article>
-              <article className="detail-card"><span className="detail-no">II.</span><span className="detail-title">THE WHERE</span><p>Wherever we finally get to be together.</p><small>THE PLACE IS STILL TO BE CONFIRMED</small></article>
-              <article className="detail-card"><span className="detail-no">III.</span><span className="detail-title">THE PLAN</span><p>One proper hello, no screen between us.</p><small>THE REST, WE'LL FIGURE OUT TOGETHER</small></article>
+              <article className="detail-card detail-card-when"><span className="detail-no">I.</span><span className="detail-title">THE WHEN</span><p>Whenever it feels right.</p><small>ONLY WHEN IT WORKS FOR BOTH OF US</small></article>
+              <article className="detail-card"><span className="detail-no">II.</span><span className="detail-title">THE WHERE</span><p>Wherever we finally get to be together.</p><small>WE CAN DECIDE TOGETHER</small></article>
+              <article className="detail-card"><span className="detail-no">III.</span><span className="detail-title">THE PLAN</span><p>One proper hello, no screen between us.</p><small>NO PLAN NEEDS TO BE MADE TODAY</small></article>
             </div>
-            <p className="details-footnote">Nothing is set in stone. The important part is getting to see you, whenever it works for us.</p>
+            <p className="details-footnote">This is just a possibility for another day. There is no date to plan around and nothing you need to decide now.</p>
           </section>
 
           <section className="soundtrack section-pad" id="soundtrack">
